@@ -1,1 +1,1 @@
-export PYTHON_BIN_PATH="C:/Python313/python.exe"
+export PYTHON_BIN_PATH="C:/Users/Administrator/Documents/GitHub/tensorflow/.venv/Scripts/python.exe"
